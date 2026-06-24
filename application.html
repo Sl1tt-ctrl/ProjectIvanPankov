@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новая заявка - Учусь.РФ</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <!-- ============================================ -->
+            <!-- МЕСТО ДЛЯ ВСТАВКИ ИЗОБРАЖЕНИЯ (ЛОГОТИП)      -->
+            <!-- ============================================ -->
+            <!-- <img src="images/logo-small.png" alt="Учусь.РФ" class="header-logo"> -->
+            <!-- ============================================ -->
+            <span class="header-title">Учусь.РФ</span>
+            <nav class="header-nav">
+                <a href="profile.html" class="nav-link">Личный кабинет</a>
+                <a href="index.html" class="nav-link" id="logoutBtn2">Выйти</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="application-container">
+        <h1>Оформление заявки на курс</h1>
+        
+        <form id="applicationForm">
+            <div class="form-group">
+                <label for="courseType">Выберите вид курса</label>
+                <select id="courseType" class="form-control" required>
+                    <option value="">-- Выберите курс --</option>
+                    <option value="Повышение квалификации">Повышение квалификации</option>
+                    <option value="Курс переподготовки">Курс переподготовки</option>
+                    <option value="Курс по охране труда">Курс по охране труда</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="startDate">Дата начала обучения (ДД.ММ.ГГГГ)</label>
+                <input type="text" id="startDate" placeholder="01.01.2026" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="paymentMethod">Способ оплаты</label>
+                <select id="paymentMethod" class="form-control" required>
+                    <option value="">-- Выберите способ оплаты --</option>
+                    <option value="Предоплата по QR-коду">Предоплата по QR-коду</option>
+                    <option value="Оплата картой МИР">Оплата картой МИР</option>
+                    <option value="Постоплата в офисе организации">Постоплата в офисе организации</option>
+                </select>
+            </div>
+            
+            <button type="submit" class="btn btn-primary">Отправить заявку</button>
+        </form>
+        
+        <div id="applicationMessage" class="success-message"></div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

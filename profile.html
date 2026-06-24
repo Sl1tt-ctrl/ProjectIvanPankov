@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет - Учусь.РФ</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <!-- ============================================ -->
+            <!-- МЕСТО ДЛЯ ВСТАВКИ ИЗОБРАЖЕНИЯ (ЛОГОТИП)      -->
+            <!-- ============================================ -->
+            <!-- <img src="images/logo-small.png" alt="Учусь.РФ" class="header-logo"> -->
+            <!-- ============================================ -->
+            <span class="header-title">Учусь.РФ</span>
+            <nav class="header-nav">
+                <a href="application.html" class="nav-link">Новая заявка</a>
+                <a href="index.html" class="nav-link" id="logoutBtn">Выйти</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="profile-container">
+        <h1>Личный кабинет</h1>
+        
+        <!-- ============================================ -->
+        <!-- СЛАЙДЕР (место для изображений)               -->
+        <!-- ============================================ -->
+        <section class="slider-section">
+            <div class="slider-container">
+                <div class="slider">
+                    <!-- ============================================ -->
+                    <!-- МЕСТО ДЛЯ ВСТАВКИ 4 ИЗОБРАЖЕНИЙ ДЛЯ СЛАЙДЕРА -->
+                    <!-- ============================================ -->
+                    <!-- <div class="slide"><img src="images/slide1.jpg" alt="Слайд 1"></div> -->
+                    <!-- <div class="slide"><img src="images/slide2.jpg" alt="Слайд 2"></div> -->
+                    <!-- <div class="slide"><img src="images/slide3.jpg" alt="Слайд 3"></div> -->
+                    <!-- <div class="slide"><img src="images/slide4.jpg" alt="Слайд 4"></div> -->
+                    <!-- ============================================ -->
+                </div>
+                <button class="slider-btn prev-btn">&#10094;</button>
+                <button class="slider-btn next-btn">&#10095;</button>
+                <div class="slider-dots"></div>
+            </div>
+        </section>
+
+        <section class="applications-section">
+            <h2>Мои заявки</h2>
+            <div class="applications-list" id="applicationsList">
+                <p class="empty-message">У вас пока нет заявок</p>
+            </div>
+        </section>
+
+        <section class="reviews-section">
+            <h2>Оставить отзыв</h2>
+            <form id="reviewForm">
+                <div class="form-group">
+                    <label for="reviewApplication">Выберите заявку для отзыва</label>
+                    <select id="reviewApplication" class="form-control">
+                        <option value="">-- Выберите заявку --</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="reviewText">Ваш отзыв</label>
+                    <textarea id="reviewText" rows="4" placeholder="Напишите ваш отзыв..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Отправить отзыв</button>
+            </form>
+            <div id="reviewMessage" class="success-message"></div>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

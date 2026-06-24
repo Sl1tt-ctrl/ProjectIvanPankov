@@ -1,0 +1,681 @@
+/* ============================================ */
+/* Руководство по стилю                          */
+/* Цветовая палитра:                            */
+/* Базовый синий: #007bff                       */
+/* Темно-синий: #0d47a1                         */
+/* Серый (фон): #ced4da                        */
+/* Светло-серый: #dee2e6                       */
+/* Белый (шрифт): #ffffff                       */
+/* Шрифт: Inter                                 */
+/* ============================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #ced4da;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ========== ОБЩИЕ ЭЛЕМЕНТЫ ========== */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+    padding: 20px;
+}
+
+.auth-card {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 420px;
+}
+
+.auth-card h1 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #0d47a1;
+    text-align: center;
+    margin-bottom: 4px;
+}
+
+.auth-card h2 {
+    font-size: 24px;
+    font-weight: 500;
+    color: #333;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.logo {
+    display: block;
+    margin: 0 auto 20px;
+    max-width: 180px;
+    height: auto;
+}
+
+/* ========== ФОРМЫ ========== */
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px 14px;
+    font-size: 16px;
+    font-family: 'Inter', sans-serif;
+    border: 1.5px solid #ced4da;
+    border-radius: 8px;
+    background: #fff;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.15);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.error-message {
+    color: #dc3545;
+    font-size: 12px;
+    font-weight: 300;
+    margin-top: 4px;
+    min-height: 18px;
+}
+
+.success-message {
+    color: #28a745;
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: 12px;
+    padding: 10px;
+    background: #e8f5e9;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* ========== КНОПКИ ========== */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.15s ease;
+    width: 100%;
+    text-align: center;
+}
+
+.btn-primary {
+    background: #007bff;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background: #0d47a1;
+    transform: translateY(-1px);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+.btn-success {
+    background: #28a745;
+    color: #ffffff;
+}
+
+.btn-success:hover {
+    background: #1e7e34;
+}
+
+.btn-warning {
+    background: #ffc107;
+    color: #333;
+}
+
+.btn-warning:hover {
+    background: #e0a800;
+}
+
+.btn-danger {
+    background: #dc3545;
+    color: #ffffff;
+}
+
+.btn-danger:hover {
+    background: #bd2130;
+}
+
+.btn-sm {
+    padding: 6px 12px;
+    font-size: 14px;
+    width: auto;
+}
+
+/* ========== ССЫЛКИ ========== */
+.auth-link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 16px;
+    color: #555;
+}
+
+.auth-link a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.auth-link a:hover {
+    text-decoration: underline;
+}
+
+/* ========== ХЕДЕР ========== */
+.header {
+    background: #0d47a1;
+    padding: 12px 0;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.header-logo {
+    height: 40px;
+    width: auto;
+    margin-right: 12px;
+}
+
+.header-nav {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.nav-link {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: background 0.3s ease;
+}
+
+.nav-link:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+/* ========== ОСНОВНОЙ КОНТЕНТ ========== */
+.profile-container,
+.application-container,
+.admin-container {
+    max-width: 1100px;
+    width: 100%;
+    padding: 30px 20px;
+    flex: 1;
+}
+
+.profile-container h1,
+.application-container h1,
+.admin-container h1 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #0d47a1;
+    margin-bottom: 24px;
+}
+
+/* ========== СЛАЙДЕР ========== */
+.slider-section {
+    margin-bottom: 32px;
+}
+
+.slider-container {
+    position: relative;
+    max-width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    background: #dee2e6;
+}
+
+.slider {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.slide {
+    min-width: 100%;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    border: none;
+    font-size: 28px;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: background 0.3s ease;
+}
+
+.slider-btn:hover {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.prev-btn {
+    left: 12px;
+}
+
+.next-btn {
+    right: 12px;
+}
+
+.slider-dots {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 0;
+    background: #fff;
+}
+
+.slider-dots .dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #ced4da;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.slider-dots .dot.active {
+    background: #007bff;
+}
+
+/* ========== ЗАЯВКИ ========== */
+.applications-section,
+.reviews-section {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.applications-section h2,
+.reviews-section h2 {
+    font-size: 24px;
+    font-weight: 500;
+    color: #0d47a1;
+    margin-bottom: 16px;
+}
+
+.application-item {
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 12px;
+    transition: border-color 0.3s ease;
+}
+
+.application-item:hover {
+    border-color: #007bff;
+}
+
+.application-item .app-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.application-item .app-status {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.status-new {
+    background: #ffc107;
+    color: #333;
+}
+
+.status-learning {
+    background: #007bff;
+    color: #fff;
+}
+
+.status-completed {
+    background: #28a745;
+    color: #fff;
+}
+
+.application-item .app-details {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #555;
+}
+
+/* ========== АДМИНКА ========== */
+.admin-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 24px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.filter-group,
+.sort-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.filter-group label,
+.sort-group label {
+    font-weight: 500;
+    font-size: 14px;
+    color: #555;
+}
+
+.filter-group select,
+.sort-group select {
+    padding: 6px 12px;
+    font-size: 14px;
+    border: 1.5px solid #ced4da;
+    border-radius: 6px;
+    background: #fff;
+}
+
+.applications-table-container {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    overflow-x: auto;
+}
+
+.applications-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.applications-table th {
+    background: #0d47a1;
+    color: #ffffff;
+    padding: 12px 16px;
+    text-align: left;
+    font-weight: 500;
+}
+
+.applications-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.applications-table tr:hover td {
+    background: #f8f9fa;
+}
+
+.applications-table .status-badge {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+    display: inline-block;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+    padding: 12px;
+}
+
+.page-btn {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s ease;
+}
+
+.page-btn:hover {
+    background: #0d47a1;
+}
+
+.page-info {
+    font-size: 14px;
+    color: #555;
+}
+
+.empty-message {
+    text-align: center;
+    color: #888;
+    padding: 30px 0;
+    font-size: 16px;
+}
+
+/* ========== МИКРОАНИМАЦИИ ========== */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.auth-card,
+.profile-container .applications-section,
+.profile-container .reviews-section,
+.admin-container .admin-controls,
+.admin-container .applications-table-container {
+    animation: fadeIn 0.4s ease;
+}
+
+.btn {
+    transition: background 0.3s ease, transform 0.15s ease;
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.15);
+}
+
+/* ========== АДАПТИВНОСТЬ ========== */
+@media (max-width: 768px) {
+    .auth-card {
+        padding: 24px;
+    }
+    
+    .auth-card h1 {
+        font-size: 28px;
+    }
+    
+    .auth-card h2 {
+        font-size: 20px;
+    }
+    
+    .header-container {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    
+    .header-title {
+        font-size: 20px;
+    }
+    
+    .header-nav {
+        gap: 8px;
+    }
+    
+    .nav-link {
+        font-size: 14px;
+        padding: 4px 10px;
+    }
+    
+    .profile-container h1,
+    .application-container h1,
+    .admin-container h1 {
+        font-size: 28px;
+    }
+    
+    .slide {
+        height: 200px;
+    }
+    
+    .admin-controls {
+        flex-direction: column;
+    }
+    
+    .applications-table {
+        font-size: 12px;
+    }
+    
+    .applications-table th,
+    .applications-table td {
+        padding: 8px 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .auth-card {
+        padding: 16px;
+    }
+    
+    .auth-card h1 {
+        font-size: 24px;
+    }
+    
+    .slide {
+        height: 160px;
+    }
+    
+    .slider-btn {
+        font-size: 20px;
+        padding: 4px 12px;
+    }
+    
+    .application-item .app-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+}
+
+/* ========== УВЕДОМЛЕНИЯ (TOAST) ========== */
+.toast-notification {
+    position: fixed;
+    top: 80px;
+    right: 20px;
+    background: #0d47a1;
+    color: #ffffff;
+    padding: 16px 24px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    font-size: 14px;
+    font-weight: 500;
+    z-index: 999;
+    animation: slideIn 0.4s ease;
+    max-width: 320px;
+}
+
+.toast-notification.success {
+    background: #28a745;
+}
+
+.toast-notification.error {
+    background: #dc3545;
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateX(40px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+.toast-notification.hide {
+    animation: slideOut 0.4s ease forwards;
+}
+
+@keyframes slideOut {
+    from { opacity: 1; transform: translateX(0); }
+    to { opacity: 0; transform: translateX(40px); }
+}
